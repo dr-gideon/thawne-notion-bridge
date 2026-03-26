@@ -1,0 +1,10 @@
+config/.env
+config/notion_ids.json
+data/thawne.db
+data/thawne.db-wal
+data/thawne.db-shm
+data/processed/*.md
+__pycache__/
+*.pyc
+.venv/
+*.bak*

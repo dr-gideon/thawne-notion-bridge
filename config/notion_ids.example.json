@@ -1,0 +1,13 @@
+{
+  "hub_page": "your-hub-page-id",
+  "intel_inbox": "your-intel-inbox-database-id",
+  "entities": "your-entities-database-id",
+  "developments": "your-developments-database-id",
+  "sweep_reports": "your-sweep-reports-database-id",
+  "data_sources": {
+    "intel_inbox": "your-intel-inbox-data-source-id",
+    "entities": "your-entities-data-source-id",
+    "developments": "your-developments-data-source-id",
+    "sweep_reports": "your-sweep-reports-data-source-id"
+  }
+}
